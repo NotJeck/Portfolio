@@ -1,16 +1,13 @@
-/* Reset & base */
 * { margin:0; padding:0; box-sizing:border-box; }
 html { scroll-behavior:smooth; scroll-padding-top: 80px; }
 body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif; color:#333; line-height:1.6; }
 a { color:inherit; text-decoration:none; }
 
-/* Navigation */
 header { position:sticky; top:0; background:#fff; box-shadow:0 2px 8px rgba(0,0,0,0.05); z-index:100; }
 .fornav ul { list-style:none; display:flex; justify-content:center; gap:40px; padding:16px; }
 .fornav a { font-weight:600; transition:color .25s; }
 .fornav a.active, .fornav a:hover { color:#0077ff; }
 
-/* Hero */
 .hero { padding:100px 10%; background:linear-gradient(135deg,#f0f4ff,#e8ecf8); }
 .hero-container { display:flex; align-items:center; justify-content:center; gap:60px; max-width:1200px; margin:auto; flex-wrap:wrap; }
 .profile-photo { width:280px; height:280px; border-radius:50%; object-fit:cover; border:6px solid #0077ff; box-shadow:0 6px 20px rgba(0,0,0,0.1); animation:float 6s ease-in-out infinite; }
@@ -24,12 +21,10 @@ header { position:sticky; top:0; background:#fff; box-shadow:0 2px 8px rgba(0,0,
 .social-links a { font-size:1.6rem; color:#0077ff; transition:transform .25s; }
 .social-links a:hover { transform:translateY(-4px); }
 
-/* About */
 .about { padding:80px 10%; background:#fff; text-align:center; margin-bottom:120px; }
 .about h2 { font-size:2rem; margin-bottom:16px; color:#222; }
 .about p { max-width:800px; margin:auto; color:#555; }
 
-/* Projects */
 .projects { padding:80px 10%; background:#f9faff; text-align:center; }
 .projects h2 { font-size:2rem; margin-bottom:36px; color:#222; }
 .project-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:20px; max-width:1000px; margin:auto; }
@@ -43,7 +38,6 @@ header { position:sticky; top:0; background:#fff; box-shadow:0 2px 8px rgba(0,0,
 .tags { padding:0 12px 12px; display:flex; flex-wrap:wrap; gap:6px; }
 .tags span { background:#e0f0ff; color:#0077ff; font-size:.75rem; padding:4px 8px; border-radius:999px; font-weight:600; }
 
-/* Contact Section */
 .contact { padding:80px 10%; background:#fff; text-align:center; }
 .contact h2 { font-size:2rem; margin-bottom:26px; color:#222; }
 #contact-form { max-width:500px; margin:auto; display:flex; flex-direction:column; gap:16px; }
@@ -53,50 +47,35 @@ textarea.form-input { min-height:150px; resize:vertical; }
 .btn.submit { background:#0077ff; color:#fff; padding:12px 20px; border:none; border-radius:10px; cursor:pointer; font-weight:700; transition:background .25s, transform .2s; }
 .btn.submit:hover { background:#005fcc; transform:translateY(-2px); }
 
-/* Footer */
 footer { background:#f3f6ff; padding:22px 10%; text-align:center; position:relative; }
 footer p { color:#555; }
 .back-to-top { position:absolute; right:20px; bottom:18px; font-size:1.6rem; color:#0077ff; }
 
-/* Animations */
 @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-14px)} }
 @keyframes gradient { 0%{background-position:0% 50%} 100%{background-position:200% 50%} }
 
-/* Responsive */
 @media (max-width:900px) {
   .hero-container { flex-direction:column; text-align:center; }
   .profile-photo { width:220px; height:220px; }
 
 }
-/* Education Section */
+
 .education { padding:80px 10%; background:#f9faff; text-align:center; }
 .education h2 { font-size:2rem; margin-bottom:36px; color:#222; }
 .education-list { display:flex; flex-direction:column; gap:20px; max-width:800px; margin:auto; text-align:left; }
 .education-item h3 { font-size:1.2rem; color:#0077ff; margin-bottom:4px; }
 .education-item p { font-size:1rem; color:#555; }
 
-/* Contact Info (extra details inside Contact Section) */
 .contact-info { margin-top:40px; text-align:left; max-width:500px; margin-left:auto; margin-right:auto; }
 .contact-info p { margin-bottom:8px; color:#555; font-size:1rem; }
 .contact-info i { color:#0077ff; margin-right:8px; }
-/* Skills Section */
+
 .skills { padding:80px 10%; background:#fff; text-align:center; }
 .skills h2 { font-size:2rem; margin-bottom:36px; color:#222; }
 .skills-list { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; max-width:900px; margin:auto; }
 .skill-item { background:#e0f0ff; color:#0077ff; font-weight:600; padding:8px 16px; border-radius:999px; font-size:0.95rem; transition: transform .2s; }
 .skill-item:hover { transform:translateY(-2px); }
 
-/* Contact Section Flex Layout */
-.contact-container {
-  display: flex;
-  gap: 60px;
-  justify-content: center;
-  align-items: flex-start;
-  flex-wrap: wrap;
-  max-width: 1000px;
-  margin: auto;
-}
-/* Contact Section Flex Layout - Info on the left */
 .contact-container {
   display: flex;
   gap: 60px;
@@ -107,11 +86,21 @@ footer p { color:#555; }
   margin: auto;
 }
 
-/* Basic Contact Info on the left */
+.contact-container {
+  display: flex;
+  gap: 60px;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: auto;
+}
+
+
 .contact-info { 
   flex: 1 1 300px; 
   text-align: left; 
-  order: 1; /* ensures it stays on the left */
+  order: 1; 
 }
 
 .contact-form { 
@@ -133,7 +122,6 @@ footer p { color:#555; }
   font-size:1.2rem; 
 }
 
-/* Responsive for mobile */
 @media (max-width:900px) {
   .contact-container { flex-direction: column; gap:40px; }
   .contact-info, .contact-form { order: unset; flex: 1 1 100%; }
